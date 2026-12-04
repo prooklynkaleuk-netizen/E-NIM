@@ -1,0 +1,30 @@
+.btn{ 
+    background-color: #FF7A1A;
+    color: #1A0E00; 
+   border: 3px solid #FFFFFF;
+   border-radius: 15px;
+   padding: 10px 20px ;
+   margin: 10px 20px;
+   width: 250px;
+   height: 90px;
+    font-size: 25px;
+    font-weight: 700;
+    font-family: Rajdhani;
+    text-transform: capitalize;
+    transform: skewX(-6deg);
+    transition: 0.3s;
+    cursor: pointer;
+}
+.btn span{
+    transform: skewX(6deg);
+    display: inline-block;
+}
+.btn:hover{
+    background-color: #FFFFFF;
+    color: #FF7A1A;
+}
+
+.btn:active{
+    transform: scale(0.75) skewX(-6deg);
+      
+}
