@@ -4,27 +4,41 @@
    border: 3px solid #FFFFFF;
    border-radius: 15px;
    padding: 10px 20px ;
-   margin: 10px 20px;
-   width: 250px;
-   height: 90px;
+   margin: 0;
+   width: 350px;
+   height: 64px;
     font-size: 25px;
     font-weight: 700;
     font-family: Rajdhani;
-    text-transform: capitalize;
     transform: skewX(-6deg);
+     white-space: nowrap; 
+    text-transform: uppercase;  
+    font-family: Rajdhani, Arial, sans-serif;
     transition: 0.3s;
     cursor: pointer;
+    display: flex; 
+    align-items: center;
+     padding: 0 22px;
+     
 }
 .btn span{
     transform: skewX(6deg);
-    display: inline-block;
+    display: inline-flex; align-items: center; gap: 16px;
 }
 .btn:hover{
     background-color: #FFFFFF;
-    color: #FF7A1A;
+    color: #C2410C;;
 }
 
 .btn:active{
     transform: scale(0.75) skewX(-6deg);
       
+}
+.btn.bleu {
+     background-color: #4DA3FF;
+     color: #1A0E00;
+     }
+.btn.bleu:hover{
+    background-color: #FFFFFF;
+    color: #4DA3FF;
 }

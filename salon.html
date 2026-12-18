@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="composantstyle/salon.css">
+    <link rel="stylesheet" href="bouton.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+    <script src="js/salon.js" type="texte/javascript" defer></script>
+    <title>Creation de salon </title>
+</head>
+<body class="sombre" onload="verifie()">
+    <main class="ecran">
+        <header class="haut">
+    <div class="ligne">
+        <a class="rond" href="index.html" aria-label="Retour à l'accueil">←</a>
+        <div>
+            <h1>Salon de jeu</h1>
+            <p class="doux">Choisissez comment entrer dans la partie.</p>
+        </div>
+    </div>
+    <div class="ligne">
+        <span class="cories"><b>1 250</b> cories</span>
+        <span class="piece">C</span>
+    </div>
+</header>
+    <div class="contenu">
+        <div class="rangee">
+             <section class="carte carte-hote">
+              <span class="tag tag-hote">HÔTE</span>
+                <h2>Créer un salon</h2>
+                   <p class="doux">Vous devenez l'hôte. Un code de salon est généré : partagez-le à 
+                    votre adversaire. Avant de lancer, vous réglez le chrono du tour (15 s 
+                      par défaut) et la durée de la pause réseau (15 s)</p>
+                      <button class="btn"><span>+ Creer le salon  </span></button>
+                   </section>  
+
+                   <section class="carte carte-adv">
+            <span class="tag tag-adv">adversaire</span>
+            <span class="tag tag-spec">Spectateur </span>
+            <h2>rejoindre le salon </h2>
+                 <label for="code">Code du salon</label>
+              <input class="champ" id="code" type="text" placeholder="NIM-7K4Q">
+             <p class="erreur" id="erreur" role="alert" hidden></p>
+              <p class="doux">Premier à entrer : vous êtes l'adversaire. Salon déjà à deux joueurs : vous 
+              regardez en spectateur</p>
+               <button class="btn bleu"><span>REJOINDRE ></span> </button>
+             </section>
+        </div>
+
+    
+    <div class="rangee">
+           <section class="carte carte-role">
+        <span  class="tag tag-hote">HOTE</span>
+        <p class="doux">Crée le salon, règle le chrono, valide le début de la 
+partie.</p>
+    </section>
+        <section class="carte carte-role">
+        <span class="tag tag-adv">
+            ADVERSAIRE
+        </span>
+        <p class="doux">le premier à entrer dans un salon qui n'a qu'un seul 
+joueur.</p>
+        </section>
+    <section class=" carte carte-role">
+        <span class="tag tag-spec">
+            SPECTATEUR
+        </span>
+        <p class="doux">Tout entrant suivant : suit la partie en direct, sans 
+jouer.</p>
+    </section>
+             </div>
+      </div>       
+
+ 
+   <footer class="bas carte">
+            <div>Votre identifiant réseau <b>#2417#</b></div>
+            <div>✓ Réseau P2P prêt</div>
+        </footer>
+
+    </main>
+    
+</body>
+</html>
