@@ -1,0 +1,536 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-image: url('./Assets/icons/Background.svg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    background-color: #fff;
+    color:#0B2447;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Layout  */
+
+.game {
+    min-height: 100vh;
+    padding: 40px;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: 224px 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header header"
+        "menu hero"
+        "footer footer";
+    column-gap: 24px;
+}
+
+.top-bar {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+        "player . account"
+        "progress . .";
+    row-gap: 12px;
+    column-gap: 20px;
+    align-items: start;
+    grid-area: header;
+}
+
+.main-menu {
+    grid-area: menu;
+    align-self: start;
+    margin-top: 32px;
+}
+
+.hero {
+    grid-area: hero;
+    align-self: start;
+    justify-self: center;
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.game-footer {
+    grid-area: footer;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.background-shapes {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/*  Player info  */
+
+.player-info{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    width: max-content;
+    column-gap: 8px;
+    align-items: center;
+    grid-area: player;
+}
+
+.player-star{
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    width: 50px;
+    height: 46px;
+    padding: 6px 9px;
+    object-fit: contain;
+    background: #F2C230;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.player-name{
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.1;
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.player-id{
+    grid-column: 3;
+    grid-row: 1;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.player-division{
+    grid-column: 2 / span 2;
+    grid-row: 2;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/*  Progress bar */
+
+.level-progress{
+    width: 296px;
+    max-width: 100%;
+    grid-area: progress;
+}
+
+.progress-bar {
+    display: block;
+    width: 100%;
+    height: 21px;
+    appearance: none;
+    border: 2px solid #FFFFFF;
+    border-radius: 3px;
+    overflow: hidden;
+    background: #D3E3F7;
+}
+
+.progress-bar::-webkit-progress-bar {
+    background: #D3E3F7;
+}
+
+.progress-bar::-webkit-progress-value {
+    background: #2EB849;
+}
+
+.progress-bar::-moz-progress-bar {
+    background: #2EB849;
+}
+
+.progress-text {
+    margin: 5px 0 0;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/*  Account controls  */
+
+.account-controls {
+    grid-area: account;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.balance {
+    font-family: "Rajdhani", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.coin-button,
+.icon-button {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition:
+        transform 150ms cubic-bezier(.2, .8, .2, 1),
+        filter 150ms cubic-bezier(.2, .8, .2, 1);
+}
+
+.coin-button {
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1;
+    color: #0B2447;
+    background: #F2C230;
+    border: 2px solid #FFFFFF;
+}
+
+.icon-button {
+    background: rgba(125, 182, 247, 0.28);
+}
+
+.icon-button img {
+    display: block;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.coin-button:hover,
+.icon-button:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+}
+
+.coin-button:active,
+.icon-button:active {
+    filter: brightness(0.95);
+    transform: translateY(1px) scale(0.97);
+}
+
+.coin-button:focus-visible,
+.icon-button:focus-visible {
+    outline: 3px solid #1F6FE0;
+    outline-offset: 3px;
+}
+
+/*  Main menu  */
+
+.main-menu ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.main-menu a {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 40px;
+    padding: 0 16px;
+    color: #FFFFFF;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.6px;
+    text-decoration: none;
+    transition:
+        transform 150ms cubic-bezier(.2, .8, .2, 1),
+        filter 150ms cubic-bezier(.2, .8, .2, 1);
+}
+
+/* The skewed background: the text and icon stay straight */
+.main-menu a::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border: 3px solid #FFFFFF;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #2273E6 0%, #1B5FD1 100%);
+    box-shadow: 0 2px 6px rgba(11, 36, 71, 0.25);
+    transform: skewX(-6deg);
+}
+
+.main-menu img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.main-menu a:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+.main-menu a:active {
+    filter: brightness(0.95);
+    transform: translateY(1px);
+}
+
+.main-menu a:focus-visible {
+    outline: 3px solid #FF7A1A;
+    outline-offset: 3px;
+}
+
+/*  Hero logo + NIM text */
+
+.hero-logo {
+    display: block;
+    width: clamp(116px, 14vw, 205px);
+    height: auto;
+    filter: drop-shadow(0 7px 11px rgba(184, 59, 5, 0.28));
+}
+
+/* "NIM" written under the logo */
+.hero::after {
+    content: "NIM";
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 4.4vw, 64px);
+    line-height: 1;
+    letter-spacing: 0.4em;
+    padding-left: 0.4em; /* balances the trailing letter-spacing so it stays centered */
+    color: #0B2447;
+}
+
+/*  Background shapes  */
+
+.background-shapes img {
+    position: absolute;
+    display: block;
+    width: clamp(104px, 14.7vw, 230px);
+    height: auto;
+}
+
+.shape-top-right {
+    top: 34%;
+    left: 83%;
+    transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.shape-top-left {
+    top: 36%;
+    left: 41%;
+    transform: translate(-50%, -50%) rotate(68deg);
+}
+
+.shape-bottom-left {
+    top: 72%;
+    left: 36%;
+    transform: translate(-50%, -50%) rotate(88deg);
+}
+
+.shape-bottom-right {
+    top: 65%;
+    left: 84%;
+    transform: translate(-50%, -50%) rotate(-2deg);
+}
+
+/* Last game */
+
+.last-game {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-height: 42px;
+    padding: 7px 14px 7px 12px;
+    border-radius: 16px;
+    background: #FFFFFF;
+    box-shadow: 0 2px 6px rgba(11, 36, 71, 0.25);
+}
+
+.last-game-icon {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.last-game-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.last-game h2 {
+    margin: 0;
+    color: #0B2447;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.65;
+}
+
+.last-game p {
+    margin: 0;
+    color: #0B2447;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.last-game strong {
+    font-weight: 600;
+}
+
+
+.play-button {
+    position: relative;
+    isolation: isolate;
+    display: block;
+    flex: none;
+    width: 212px;
+    height: 60px;
+    text-decoration: none;
+    transition: filter 150ms cubic-bezier(.2, .8, .2, 1);
+}
+
+/* 1. white outline of the whole arrow */
+.play-button::before,
+.play-button::after {
+    content: "";
+    position: absolute;
+    clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%);
+}
+
+.play-button::before {
+    inset: 0;
+    z-index: -4;
+    background: #FFFFFF;
+}
+
+/* 2. orange arrow, 3px inside the outline */
+.play-button::after {
+    inset: 3px;
+    z-index: -3;
+    background: #FF7A1A;
+}
+
+/* Left part, holding the label */
+.play-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 146px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    color: #FFFFFF;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+/* 3. white chevron (the separator between navy and orange) */
+.play-label::before,
+.play-label::after {
+    content: "";
+    position: absolute;
+    clip-path: polygon(0 0, 82% 0, 100% 50%, 82% 100%, 0 100%);
+}
+
+.play-label::before {
+    inset: 0;
+    z-index: -2;
+    background: #FFFFFF;
+}
+
+/* 4. navy chevron on top of the white one */
+.play-label::after {
+    inset: 3px 3px 3px 3px;
+    z-index: -1;
+    background: #0B2447;
+}
+
+/* Triangle icon in the orange part, dark for contrast on orange */
+.play-icon {
+    position: absolute;
+    top: 50%;
+    right: 40px;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    transform: translateY(-50%);
+    filter: brightness(0);
+}
+
+.play-button:hover {
+    filter: brightness(1.08);
+}
+
+.play-button:active {
+    filter: brightness(0.95);
+}
+
+.play-button:focus-visible {
+    outline: 3px solid #1F6FE0;
+    outline-offset: 4px;
+}
+
+/* Small screens  */
+
+@media (max-width: 900px) {
+    .game {
+        padding: 24px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "hero"
+            "menu"
+            "footer";
+        row-gap: 24px;
+    }
+
+    .main-menu {
+        margin-top: 0;
+        max-width: 280px;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: 100ms !important;
+    }
+}
