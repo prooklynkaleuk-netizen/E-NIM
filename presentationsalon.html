@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bouton.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="composantstyle/presentationsalon.css">
+    <script src="" type="texte/javascript"></script>
+    <title>presentationsalon</title>
+</head>
+<body class="sombre">
+  <main class="fond">
+    <section class="boite" role="dialog" aria-labelledby="titre">
+      <header class="entete">
+        <h1 id="titre">Prêt pour le match ?</h1>
+        <span class="tag" id="etiquette">SALON · NIM-7K4Q</span>
+      </header>
+
+      <div class="rangee">
+        <section class="joueur joueur-moi">
+          <div class="embleme">★</div>
+          <span class="tag tag-hote">VOUS</span>
+          <h2 id="pseudo-moi">Keleo</h2>
+          <p class="doux">#2417# · Division Or</p>
+          <p class="points" id="points-moi">1 255</p>
+          <p class="etiq">cories</p>
+          <p class="doux">Hôte du salon</p>
+        </section>
+        <p class="vs">VS</p>
+        <section class="joueur joueur-adv"> … même structure, ids pseudo-adv / points-adv … </section>
+      </div>
+
+      <ul class="regles" id="regles">
+        <li>Mode tiré au hasard au lancement</li>
+        <li>15 s par coup</li>
+        <li>1 Joker par joueur</li>
+        <li>Empreinte de chaque coup</li>
+      </ul>
+
+      <p class="gains">
+        <span class="tag tag-ok">✓ +5</span>
+        <span class="tag tag-ko">✕ −5</span>
+        <span class="doux" id="note">Victoire ou défaite en partie de salon · 3 spectateurs</span>
+      </p>
+
+      <footer class="bas">
+        <p id="statut" role="status"><span class="spinner" id="spinner"></span>En attente de votre adversaire…</p>
+        <div>
+          <button type="button" class="btn g" id="annuler"><span>ANNULER</span></button>
+          <button type="button" class="btn" id="lancer" disabled><span>LANCER LA PARTIE</span></button>
+        </div>
+      </footer>
+    </section>
+  </main>
+</html>

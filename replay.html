@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historique et replay</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="composantstyle/bouton.css">
+    <link rel="stylesheet" href="composantstyle/replay.css">
+    <script src="js/jeu/plateau.js" defer></script>
+    <script src="js/jeu/modes.js" defer></script>
+    <script src="js/jeu/empreinte.js" defer></script>
+    <script src="js/jeu/anticheat.js" defer></script>
+    <script src="js/jeu/minuteur.js" defer></script>
+    <script src="js/jeu/partie.js" defer></script>
+    <script src="js/export.js" defer></script>
+    <script src="js/replay.js" defer></script>
+</head>
+<body class="sombre">
+<main class="ecran">
+    <header class="entete">
+        <a href="index.html" class="rond" aria-label="Retour à l'accueil">←</a>
+        <h1>GESTIONNAIRE</h1>
+        <nav class="onglets">
+            <a href="replay.html" class="actif">Historique et replay</a>
+            <a href="statistiques.html">Statistiques</a>
+        </nav>
+        <span class="cories"><b>1 255</b> cories <span class="piece">C</span></span>
+    </header>
+
+    <div class="contenu">
+
+        <!-- COLONNE GAUCHE : la liste + l'import -->
+        <aside class="gauche">
+            <p class="doux">PARTIES ENREGISTRÉES</p>
+            <div id="liste-parties"></div>
+
+            <section class="boite fichier">
+                <h2>Importer une partie</h2>
+                <p class="doux">Dépose un fichier .json ou .csv téléchargé après une partie.</p>
+                <p class="erreur" id="erreur" role="alert" hidden></p>
+                <label class="btn g" for="fichier"><span>CHOISIR UN FICHIER</span></label>
+                <input type="file" id="fichier" accept=".json,.csv" hidden>
+                <button class="btn g" id="exemple"><span>PARTIE D'EXEMPLE</span></button>
+            </section>
+        </aside>
+
+        <!-- COLONNE DROITE : la visionneuse -->
+        <section class="boite droite" id="contenu-replay" hidden>
+            <div class="titre-ligne">
+                <h2 id="titre-partie">Joueur contre Joueur</h2>
+                <span class="tag tag-mode" id="mode">MBOUTMAN</span>
+                <span class="coup"><b id="coup-num">ÉTAPE 0</b> <span class="doux" id="coup-sur">sur 0</span></span>
+            </div>
+
+            <div id="plateau" aria-label="Plateau des bâtonnets"></div>
+
+            <div class="infos" role="status">
+                <p class="phrase" id="phrase"></p>
+                <p class="doux" id="detail"></p>
+                <p id="verdict"></p>
+            </div>
+
+            <div class="boutons">
+                <button class="btn g" id="precedent"><span>PRÉCÉDENT</span></button>
+                <div class="points" id="points" role="img" aria-label="Progression"></div>
+                <button class="btn" id="suivant"><span>SUIVANT</span></button>
+            </div>
+
+            <div class="telecharger" id="export">
+                <span class="doux">Télécharger cette partie :</span>
+                <button class="btn g petit" id="tel-json"><span>.JSON</span></button>
+                <button class="btn g petit" id="tel-csv"><span>.CSV</span></button>
+            </div>
+        </section>
+
+    </div>
+</main>
+</body>
+</html>
