@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+    background: radial-gradient(ellipse at bottom, #3a1c0c, #0E0A0B 45%);
+    color: #FFF6EC;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vh 40px;
+}
+
+.header-left, .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+h1, h2, strong, .banner, .avatar, .badge, .label, #fight {
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+}
+
+h1 { font-size: 36px; line-height: 1; }
+
+.subtitle { color: #BDB3AE; margin-top: 4px; }
+
+.back, .avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+}
+
+.back { background-color: #2A2424; }
+.back img { filter: brightness(0) invert(1); }
+
+.avatar {
+    border: 3px solid white;
+    background-color: #F2C230;
+    color: #1A0E00;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    border-radius: 99px;
+    background-color: #3DDC84;
+    color: #0E0A0B;
+}
+
+.points strong { font-size: 24px; }
+
+/* map on the left, panel on the right */
+main {
+    flex: 1;          /* takes the height left under the header */
+    min-height: 0;
+    display: flex;
+    gap: 32px;
+    padding: 0 40px 3vh;
+}
+
+#map, #panel {
+    background-color: #1B1210;
+    border: 1px solid #4A403D;
+    border-radius: 16px;
+}
+
+#map {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+}
+
+#map text {
+    fill: #BDB3AE;
+    font-size: 12px;
+    text-anchor: middle;
+}
+
+#map .name {
+    fill: #FFF6EC;
+    font: 700 16px "Rajdhani", sans-serif;
+}
+
+#map .me { fill: #FF9A3C; }
+#map .star { fill: #1A0E00; font-size: 16px; }
+
+#panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.4vh;
+    width: 340px;
+    padding: 2.4vh 22px;
+    border-top: 5px solid #4DA3FF;
+}
+
+.label, .info { color: #BDB3AE; font-size: 12px; }
+.label { letter-spacing: 2px; }
+
+#next-opponent { font-size: 30px; line-height: 1; }
+
+.row { display: flex; align-items: center; gap: 12px; }
+
+.hexagon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    width: 56px;
+    height: 50px;
+    color: #1A0E00;
+    font-size: 28px;
+    clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+}
+
+.badge {
+    padding: 4px 12px;
+    border-radius: 99px;
+    background-color: #4DA3FF;
+    color: #0E0A0B;
+    font-size: 13px;
+}
+
+#player-list {
+    list-style: none;
+    border-top: 1px solid #4A403D;
+}
+
+#player-list li {
+    display: flex;
+    padding: 1vh 0;
+    border-bottom: 1px solid #4A403D;
+}
+
+#player-list strong { width: 120px; font-size: 16px; }
+
+#fight {
+    margin-top: auto;   /* stays at the bottom */
+    padding: 1.4vh;
+    background: linear-gradient(#FF7A1A, #E85A0C);
+    border: 3px solid white;
+    border-radius: 12px;
+    color: #1A0E00;
+    font-size: 19px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transform: skewX(-6deg);
+}
+
+#fight span { display: block; transform: skewX(6deg); }

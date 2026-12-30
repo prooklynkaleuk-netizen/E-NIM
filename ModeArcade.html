@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>MODE ARCADE</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="ModeArcade.css" rel="stylesheet">
+        <script src="ModeArcade.js" defer ></script>
+    </head>
+    <body>
+
+    <header>
+    <div class="header-left">
+        <a href="index.html" class="back" aria-label="Retour">
+            <img src="/Assets/icons/back-svgrepo-com.svg" alt="" width="20" height="20">
+        </a> 
+        <div>
+
+        <h1>Mode Arcade</h1>
+        <p>Grimpez en battant des joueurs mieux classés.</p>
+        </div>
+        </div>
+
+    <div class="header-right">
+        <div class="banner">
+            <img src="/Assets/icons/check-svgrepo-com.svg" alt="" width="20" height="20">
+            <p>Victoire ! Direction le prochain adversaire</p>
+        </div>
+        <p class="points"> <strong id="my-points"></strong> cories</p>
+        <p class="avatar">C</p>
+    </div>
+</header>
+<main>
+    <svg id="map" viewBox="0 0 644 464"></svg>
+    <aside id="panel">
+        <p class="label">PROCHAIN ADVERSAIRE</p>
+
+<div class="row">
+    <div class="hexagon">★</div>
+    <div>
+        <h2 id="next-opponent"></h2>
+        <p class="info" id="next-details"></p>
+    </div>
+</div>
+
+<div class="row">
+    <span class="badge">ADVERSAIRE</span>
+    <p id="next-points"></p>
+</div>
+
+<p class="label">ENSUITE</p>
+<ul id="player-list"></ul>
+
+<p class="info">ⓘ Vous affrontez les joueurs qui ont plus de points que vous. Jusqu'à 500 points, la partie reste en Mboutman.</p>
+
+<button id="fight"><span></span></button>
+    </aside>
+</main>
+    
+    </body>
+</html>

@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>HOME PAGE LIGHT MODE</title>
-    <link href="./style.css" rel="stylesheet">
+    <link href="./home.css" rel="stylesheet">
+    <script type="text/javascript" src="./home.js" defer></script>
 </head>
 <body>
     <main class="game">
@@ -12,30 +13,30 @@
         <header class="top-bar">
             <div class="player-info">
                 <img class="player-star" src="./Assets/icons/filled-star-svgrepo-com.svg" alt="" width="50" height="50">
-                <h1 class="player-name">Keleo</h1>
-                <span class="player-id">#2417#</span>
-                <span class="player-division">Division Or</span>
+                <h1 class="player-name"></h1>
+                <span class="player-id"></span>
+                <span class="player-division"></span>
             </div>
 
             <div class="level-progress">
-                <progress class="progress-bar" value="70" max="100" aria-labelledby="progress-caption"></progress>
-                <p class="progress-text" id="progress-caption">70 / 100 pts · niveau suivant</p>
+                <progress class="progress-bar" value="0" max="100" aria-labelledby="progress-caption"></progress>
+                <p class="progress-text" id="progress-caption"></p>
             </div>
 
             <div class="account-controls">
-                <span class="balance">1 250 cories</span>
+                <span class="balance"></span>
 
                 <button class="coin-button" type="button" aria-label="Boutique — C">
                     C
                 </button>
 
-                <button class="icon-button" type="button" aria-label="Changer de thème">
+                <button id="theme-button" class="icon-button" type="button" aria-label="Changer de thème">
                     <img src="./Assets/icons/sun-svgrepo-com.svg" alt="" width="20" height="20">
                 </button>
 
-                <button class="icon-button" type="button" aria-label="Ouvrir les paramètres">
+                <a href="Parametres.html" class="icon-button" aria-label="Ouvrir les paramètres">
                     <img src="./Assets/icons/setting-svgrepo-com.svg" alt="" width="20" height="20">
-                </button>
+                </a>
             </div>
         </header>
 
@@ -74,11 +75,11 @@
         </nav>
 
         <footer class="game-footer">
-            <aside class="last-game" aria-labelledby="last-game-title">
-                <img class="last-game-icon" src="./Assets/icons/check-svgrepo-com.svg" alt="" width="20" height="20">
+            <aside id="last-game" class="last-game" aria-labelledby="last-game-title" hidden>
+                <span id="last-icon" class="last-game-icon"></span>
                 <div class="last-game-text">
                     <h2 id="last-game-title">Dernière partie</h2>
-                    <p><strong>Victoire +5</strong> · contre MVONDO</p>
+                    <p><strong id="last-result"></strong> · contre <span id="last-opponent"></span></p>
                 </div>
             </aside>
 
