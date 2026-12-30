@@ -1,0 +1,107 @@
+/* 1. Couleurs et mesures de la charte (thème Nuit)  */
+:root {
+    --fond: #0E0A0B;
+    --panneau: #1B1210;
+    --texte: #FFF6EC;
+    --texte-doux: #C9B8A6;
+    --bleu-adversaire: #4DA3FF;
+    --ancre: #1A0E00;               /* encre braise, texte sur couleur vive */
+    --rayon-panneau: 16px;
+    --rayon-pastille: 99px;
+}
+
+/*  2. Base de la page  */
+body {
+    background: radial-gradient(ellipse at 50% 120%, #3a1a08 0%, var(--fond) 55%);
+    color: var(--texte);
+    font-family: 'Inter', sans-serif;
+}
+.page { min-height: 100vh; padding: 24px 16px; }
+
+/*  3. Panneau central  */
+.panneau {
+    background: var(--panneau);
+    border-top: 8px solid var(--bleu-adversaire);   /* bleu = adversaire */
+    border-radius: var(--rayon-panneau);
+    width: 100%;
+    max-width: 760px;
+    padding: 32px;
+}
+
+/*  4. Pastille  */
+.pastille {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--bleu-adversaire);
+    color: var(--ancre);
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700; font-size: 18px; text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: var(--rayon-pastille);
+}
+
+/*  5. Titre  */
+.titre {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700; font-size: 40px;
+    margin: 24px 0;
+}
+
+/* ===== 6. Anneau (11 s sur 15 s) ===== */
+.anneau { position: relative; width: 160px; height: 160px; }
+.anneau svg { transform: rotate(-90deg); }          /* départ en haut */
+.anneau circle { fill: none; stroke-width: 10; }
+.anneau-fond { stroke: #4a403d; }
+.anneau-reste {
+    stroke: var(--bleu-adversaire);
+    stroke-linecap: round;
+    stroke-dasharray: 440;      /* ≈ périmètre du cercle (2 × π × 70) */
+    stroke-dashoffset: 117;     /* 440 × (1 − 11/15) */
+}
+.anneau-texte {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+}
+.chiffre {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700; font-size: 48px; line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+.unite { color: var(--texte-doux); font-size: 14px; }
+
+/*  7. Explication  */
+.explication {
+    max-width: 52ch; margin: 24px auto; line-height: 1.5;
+}
+
+/*  8. Étapes  */
+.etape {
+    display: flex; align-items: center; gap: 12px;
+    height: 100%;
+    text-align: left;
+    padding: 12px 16px;
+    border: 2px solid #4a403d;
+    border-radius: 12px;
+}
+.etape-active { border-color: var(--bleu-adversaire); background: #3a302d; }
+.numero {
+    flex: none;
+    width: 28px; height: 28px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: #4a403d; font-weight: 700;
+}
+.etape-active .numero { background: var(--bleu-adversaire); color: var(--ancre); }
+
+/*  9. Bas du panneau  */
+.legende { color: var(--texte-doux); font-weight: 500; }
+.bouton-secondaire {
+    background: transparent; color: var(--texte);
+    border: 2px solid #5a4f4b; border-radius: 12px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700; font-size: 20px; text-transform: uppercase;
+    letter-spacing: .03em;
+    padding: 8px 24px;
+    transform: skewX(-6deg);        /* bouton incliné de la charte */
+}
+.bouton-secondaire:hover { border-color: var(--texte); }
+.bouton-secondaire:focus-visible { outline: 3px solid var(--bleu-adversaire); outline-offset: 3px; }

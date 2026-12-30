@@ -1,0 +1,141 @@
+
+/*  Base de la page */
+body {
+    background:#0E0A0B;
+    color : white;
+}
+.page {
+    min-height: 100vh;
+    padding: 24px 16px;
+}
+
+/* 2. Panneau central */
+.panneau {
+    background: #1B1210;
+    border-top: 8px solid #4DA3FF;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 760px;
+    padding: 32px;
+}
+
+/* 3. Pastille */
+.pastille {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #4DA3FF;
+    color: #1A0E00;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 99px;
+}
+
+
+.titre {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    margin: 24px 0;
+}
+.anneau {
+    position: relative;
+    width: 160px;
+    height: 160px;
+}
+
+.anneau svg {
+    transform: rotate(-90deg);
+}
+.anneau circle {
+    fill: none;
+    stroke-width: 10;
+}
+.anneau-fond {
+    stroke: #4a403d;
+}
+.anneau-reste {
+    stroke: #4DA3FF;
+    stroke-linecap: round;
+    stroke-dasharray: 440;
+    stroke-dashoffset: 117;
+}
+.anneau-texte {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.chiffre {
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+.unite {
+    color: #C9B8A6;
+    font-size: 14px;
+}
+.explication {
+    max-width: 52ch;
+    margin: 24px auto;
+    line-height: 1.5;
+}
+.etape {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 100%;
+    text-align: left;
+    padding: 12px 16px;
+    border: 2px solid #4a403d;
+    border-radius: 12px;
+}
+.etape-active {
+    border-color: #4DA3FF;
+    background: #3a302d;
+}
+.numero {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #4a403d;
+    font-weight: 700;
+}
+.etape-active .numero {
+    background: #4DA3FF;
+    color: #1A0E00;
+}
+.legende {
+    color: #C9B8A6;
+    font-weight: 500;
+}
+.bouton-secondaire {
+    background: transparent;
+    color: #FFF6EC;
+    border: 2px solid #5a4f4b;
+    border-radius: 12px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+    padding: 8px 24px;
+    transform: skewX(-6deg);
+}
+.bouton-secondaire:hover {
+    border-color: #FFF6EC;
+}
+.bouton-secondaire:focus-visible {
+    outline: 3px solid #4DA3FF;
+    outline-offset: 3px;
+}

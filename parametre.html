@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">   
+<meta name="viewport" content="width=device-width, initial-scale=1"> 
+<title>NIMParametres</title>   
+<link rel="stylesheet" href="monfi.css">
+</head>
+
+<body>
+  <main>   
+ <div class="maboite">
+    <section>   
+      <h2>Langue</h2>
+      <button type="button">Francais</button>
+      <button type="button">English</button>
+    </section>
+
+    <!-- pour la  Luminosité -->
+    <section>
+      <h2>Luminosité</h2>
+      <button type="button">Sombre</button>
+      <button type="button">Clair</button>
+    </section>
+
+    <!-- le  Pseudo  -->
+    <section>
+    
+      <label for="pseudo">Pseudo</label>
+      <input id="pseudo" type="text"> 
+    </section>
+
+    <!-- ===== Identifiant réseau ===== -->
+    <section>
+      <h2>Identifiant réseau</h2>
+      <span id="id-reseau">#0000#</span>   <!-- valeur provisoire car  le JavaScript la remplacera plus tard -->
+      <button id="btn-copier" type="button">Copier</button>
+    </section>
+
+    <!-- pour  Réduire les animations  -->
+    <section>
+      <input id="reduire" type="checkbox">   
+      <label for="reduire">Réduire les animations</label>
+    </section>
+
+    <!-- pour les données du navigateur  -->
+    <section>
+      <h2>Données de ce navigateur</h2>
+      <p>Score, parties et statistiques sont sauvegardés ici, sans serveur.</p>
+      <button id="btn-exporter" type="button">Exporter</button>
+      <p>Seul l’organisateur peut réinitialiser votre score.</p>
+    </section>
+
+    <!-- les  Boutons du bas  -->
+    <button id="btn-fermer" type="button">Fermer</button>
+    <button id="btn-enregistrer" type="button">Enregistrer</button>
+ </div>
+  </main>
+</body>
+</html>

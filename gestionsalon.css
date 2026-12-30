@@ -1,0 +1,131 @@
+/* ===== 1. Variables de la charte (thème Nuit) ===== */
+:root {
+    --fond: #0E0A0B;
+    --panneau: #1B1210;
+    --texte: #FFF6EC;
+    --texte-doux: #C9B8A6;
+    --ligne: #4a403d;
+    --orange: #FF7A1A;
+    --orange-braise: #E85A0C;
+    --or: #F2C230;
+    --vert: #3DDC84;        /* coche : toujours accompagnée d'un texte */
+    --encre: #1A0E00;
+}
+
+/* ===== 2. Base ===== */
+body {
+    background: radial-gradient(ellipse at 50% 115%, #3a1a08 0%, var(--fond) 55%);
+    background-attachment: fixed;
+    color: var(--texte);
+    font-family: 'Inter', sans-serif;
+}
+.page { max-width: 1280px; min-height: 100vh; padding: 16px 40px 24px; }
+
+/* ===== 3. En-tête (identique aux autres pages) ===== */
+.entete { margin-bottom: 24px; }
+.bouton-rond {
+    width: 44px; height: 44px; border: 0; border-radius: 50%;
+    background: #2a2220; color: var(--texte);
+    display: grid; place-items: center;
+}
+.titre-ecran { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 32px; line-height: 1.1; }
+.sous-titre { color: var(--texte-doux); font-size: 14px; }
+.cories { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 20px; }
+.piece {
+    width: 40px; height: 40px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--or); color: var(--encre);
+    border: 3px solid #fff;
+    font-family: 'Rajdhani', sans-serif; font-weight: 700;
+}
+
+/* ===== 4. Cartes de choix ===== */
+.carte {
+    position: relative; height: 100%;
+    background: var(--panneau);
+    border: 2px solid var(--ligne);
+    border-radius: 16px;
+    padding: 24px;
+}
+.carte-active {
+    border-color: var(--orange);
+    box-shadow: 0 0 24px rgba(255, 122, 26, .35);   /* halo orange */
+}
+.icone-carte { margin-bottom: 12px; }
+.titre-carte {
+    font-family: 'Rajdhani', sans-serif; font-weight: 700;
+    font-size: 34px; line-height: 1.1; margin-bottom: 8px;
+}
+.description { color: var(--texte-doux); font-size: 15px; margin-bottom: 16px; }
+
+/* Liste avec coches vertes : le ::before dessine la coche */
+.avantages li { position: relative; padding-left: 28px; margin-bottom: 6px; font-size: 15px; }
+.avantages li::before {
+    content: ""; position: absolute; left: 4px; top: 5px;
+    width: 6px; height: 11px;
+    border: solid var(--vert); border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Pastille de sélection en haut à droite */
+.choix {
+    position: absolute; top: 20px; right: 20px;
+    width: 26px; height: 26px; border-radius: 50%;
+    display: grid; place-items: center;
+}
+.choix-coche { background: var(--orange); color: var(--encre); }
+.choix-vide  { border: 2px solid var(--ligne); }
+
+/* ===== 5. Bloc rejoindre / salons ouverts ===== */
+.bloc-salons {
+    background: var(--panneau);
+    border: 1px solid var(--ligne);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 32px;
+}
+.etiquette {
+    display: block;
+    color: var(--texte-doux); font-size: 12px; font-weight: 500;
+    text-transform: uppercase; letter-spacing: .15em;
+    margin-bottom: 8px;
+}
+.champ {
+    background: transparent; color: var(--texte);
+    border: 2px solid var(--ligne); border-radius: 10px;   /* champ : 10 px */
+    padding: 10px 16px;
+    font-family: 'Rajdhani', sans-serif; font-weight: 700;
+    font-size: 20px; letter-spacing: .12em;
+}
+.champ::placeholder { color: #8a7d76; }
+.champ:focus { outline: 3px solid var(--orange); outline-offset: 2px; }
+.puce {
+    background: #3a302d; color: var(--texte);
+    font-size: 13px; letter-spacing: .03em; text-transform: uppercase;
+    padding: 2px 14px; border-radius: 99px;
+}
+
+/* ===== 6. Boutons inclinés, texte redressé ===== */
+.bouton {
+    border-radius: 12px; padding: 10px 24px;
+    font-family: 'Rajdhani', sans-serif; font-weight: 700;
+    font-size: 20px; text-transform: uppercase; letter-spacing: .03em;
+    transform: skewX(-6deg);
+}
+.bouton-texte { display: inline-block; transform: skewX(6deg); }
+.bouton-principal {
+    background: linear-gradient(var(--orange), var(--orange-braise));
+    color: var(--encre); border: 3px solid #fff;
+}
+.bouton-secondaire { background: transparent; color: var(--texte); border: 2px solid #5a4f4b; }
+.bouton:hover { filter: brightness(1.1); }
+.bouton:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+
+/* ===== 7. Pied de page ===== */
+.info { color: var(--texte-doux); font-size: 13px; display: flex; align-items: center; gap: 8px; }
+
+/* ===== 8. Petit écran (360 px) ===== */
+@media (max-width: 575px) {
+    .page { padding: 12px; }
+    .titre-carte { font-size: 28px; }
+}

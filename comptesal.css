@@ -1,0 +1,239 @@
+
+
+body {
+    background: radial-gradient(ellipse at 50% 115%, #3a1a08 0%, #0E0A0B 55%);
+    background-attachment: fixed;
+    color: #FFF6EC;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    max-width: 1280px;
+    min-height: 100vh;
+    padding: 16px 40px 24px;
+}
+
+.entete {
+    margin-bottom: 24px;
+}
+
+.bouton-rond {
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: #2a2220;
+    color: #FFF6EC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titre-ecran {
+    font-weight: bold;
+    font-size: 32px;
+    line-height: 1.1;
+}
+
+.sous-titre {
+    color: #C9B8A6;
+    font-size: 14px;
+}
+
+.cories {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.piece {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F2C230;
+    color: #1A0E00;
+    border: 3px solid white;
+    font-weight: bold;
+}
+
+
+.carte {
+    position: relative;
+    height: 100%;
+    background: #1B1210;
+    border: 2px solid #4a403d;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.carte-active {
+    border-color: #FF7A1A;
+    box-shadow: 0 0 24px rgba(255, 122, 26, 0.35);
+}
+
+.icone-carte {
+    margin-bottom: 12px;
+}
+
+.titre-carte {
+    font-weight: bold;
+    font-size: 34px;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #C9B8A6;
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+.avantages li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.avantages li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 5px;
+    width: 6px;
+    height: 11px;
+    border: solid #3DDC84;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.choix {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choix-coche {
+    background: #FF7A1A;
+    color: #1A0E00;
+}
+
+.choix-vide {
+    border: 2px solid #4a403d;
+}
+
+
+.bloc-salons {
+    background: #1B1210;
+    border: 1px solid #4a403d;
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 32px;
+}
+
+.etiquette {
+    display: block;
+    color: #C9B8A6;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.champ {
+    background: transparent;
+    color: #FFF6EC;
+    border: 2px solid #4a403d;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.champ::placeholder {
+    color: #8a7d76;
+}
+
+.champ:focus {
+    outline: 3px solid #FF7A1A;
+    outline-offset: 2px;
+}
+
+.puce {
+    background: #3a302d;
+    color: #FFF6EC;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 2px 14px;
+    border-radius: 99px;
+}
+
+/* ===== 7. Boutons ===== */
+.bouton {
+    border-radius: 12px;
+    padding: 10px 24px;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transform: skewX(-6deg);
+}
+
+.bouton-texte {
+    display: inline-block;
+    transform: skewX(6deg);
+}
+
+.bouton-principal {
+    background: linear-gradient(#FF7A1A, #E85A0C);
+    color: #1A0E00;
+    border: 3px solid white;
+}
+
+.bouton-secondaire {
+    background: transparent;
+    color: #FFF6EC;
+    border: 2px solid #5a4f4b;
+}
+
+.bouton:hover {
+    filter: brightness(1.1);
+}
+
+.bouton:focus-visible {
+    outline: 3px solid #F2C230;
+    outline-offset: 3px;
+}
+
+.info {
+    color: #C9B8A6;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.mode-verrouille i {
+    font-size: 18px;
+    color: gray;
+}
+
+@media (max-width: 575px) {
+    .page {
+        padding: 12px;
+    }
+
+    .titre-carte {
+        font-size: 28px;
+    }
+}

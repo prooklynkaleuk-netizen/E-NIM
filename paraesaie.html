@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nimParamètres</title>
+  <!-- NOUVEAU : on charge le fichier CSS de Bootstrap (copié dans le dossier libs/) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="f.css">
+</head>
+
+<body>
+  <!-- container : centre le contenu et limite sa largeur.
+       py-5 = marge en haut et en bas (p = padding, y = vertical, 5 = taille) -->
+  <main class="container py-5">
+
+    <h1 class="mb-4">Paramètres</h1>   <!-- mb-4 = marge en bas (m = margin, b = bottom) -->
+
+    <!-- row : une ligne qui sera découpée en colonnes.  g-4 = espace entre les colonnes -->
+    <div class="row g-4">
+
+      <!-- col-md-6 : cette colonne prend la MOITIÉ de la ligne (6 sur 12)
+           sur écran moyen et plus. Sur téléphone, elle passe en pleine largeur. -->
+      <div class="col-md-6">
+
+        <section class="mb-4">
+          <h2 class="h5">Langue</h2>   <!-- h5 : on garde un <h2> (structure) mais avec une taille plus petite -->
+          <!-- btn : style de bouton Bootstrap.  btn-outline-secondary : bouton avec contour -->
+          <button type="button" class="btn btn-outline-secondary">Français</button>
+          <button type="button" class="btn btn-outline-secondary">English</button>
+        </section>
+
+        <section class="mb-4">
+          <h2 class="h5">Luminosité</h2>
+          <button type="button" class="btn btn-outline-secondary">Sombre</button>
+          <button type="button" class="btn btn-outline-secondary">Clair</button>
+        </section>
+
+      </div>
+
+      <!-- Deuxième colonne : l'autre moitié de la ligne -->
+      <div class="col-md-6">
+
+        <section class="mb-3">
+          <label for="pseudo" class="form-label">Pseudo</label>   <!-- form-label : style d'une étiquette -->
+          <input id="pseudo" type="text" maxlength="20" class="form-control">   <!-- form-control : champ pleine largeur -->
+        </section>
+
+        <section class="mb-3">
+          <h2 class="h5">Identifiant réseau</h2>
+          <!-- d-flex : met les éléments côte à côte.  align-items-center : alignés verticalement.
+               gap-3 : espace entre eux -->
+          <div class="d-flex align-items-center gap-3">
+            <span id="id-reseau" class="fs-4">#0000#</span>   <!-- fs-4 : taille de texte -->
+            <button id="btn-copier" type="button" class="btn btn-sm btn-outline-secondary">Copier</button>   <!-- btn-sm : petit bouton -->
+          </div>
+        </section>
+
+        <section class="form-check form-switch">   <!-- form-switch : la case devient un interrupteur -->
+          <input id="reduire" type="checkbox" class="form-check-input" role="switch">
+          <label for="reduire" class="form-check-label">Réduire les animations</label>
+        </section>
+
+      </div>
+    </div>
+
+    <hr class="my-4">   <!-- hr : un trait de séparation.  my-4 = marge en haut ET en bas -->
+
+    <section class="mb-4">
+      <h2 class="h5">Données de ce navigateur</h2>
+      <p class="text-secondary">Score, parties et statistiques sont sauvegardés ici, sans serveur.</p>   <!-- text-secondary : texte grisé -->
+      <button id="btn-exporter" type="button" class="btn btn-outline-secondary">Exporter</button>
+      <p class="small text-secondary mt-2">Seul l’organisateur peut réinitialiser votre score.</p>   <!-- small : petit texte.  mt-2 : marge en haut -->
+    </section>
+
+    <!-- justify-content-end : pousse les boutons à droite -->
+    <div class="d-flex justify-content-end gap-3">
+      <button id="btn-fermer" type="button" class="btn btn-outline-secondary">Fermer</button>
+      <button id="btn-enregistrer" type="button" class="btn btn-primary">Enregistrer</button>   <!-- btn-primary : bouton plein, de la couleur principale -->
+    </div>
+
+  </main>
+</body>
+</html>

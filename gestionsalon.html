@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NIM E-Sport - Gestion des salons</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="gestionsalon.css">
+</head>
+<body>
+<div class="page container-fluid d-flex flex-column">
+
+    <header class="entete d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-3">
+            <button type="button" class="bouton-rond" aria-label="Retour">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 18l-6-6 6-6"/>
+                </svg>
+            </button>
+            <div>
+                <h2 class="titre-ecran mb-0">Gestion des salons</h2>
+                <p class="sous-titre mb-0">Choisissez le type de partie à organiser</p>
+            </div>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+            <span class="cories" id="cories-entete">1 255 cories</span>
+            <span class="piece">C</span>
+        </div>
+    </header>
+
+    <!--  LES DEUX CHOIX -->
+    <section class="row g-4 mb-4">
+
+        <!-- Carte sélectionnée : Salon classique -->
+        <div class="col-12 col-md-6">
+            <article class="carte carte-active" data-type="classique">
+                <!-- Pastille cochée en haut à droite -->
+                <span class="choix">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12l5 5 9-10"/>
+                    </svg>
+                </span>
+
+                <svg class="icone-carte" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <path d="M4 14l4 4M3 18l4-4M15 4l-3 3M20 5l-4 4M17 8l-8 8"/>
+                </svg>
+                <h1 class="titre-carte">Salon classique</h1>
+                <p class="description">Un match en 1 contre 1, avec des spectateurs qui peuvent rejoindre.</p>
+
+                <ul class="avantages list-unstyled mb-0">
+                    <li>Rôles : hôte, adversaire, spectateurs</li>
+                    <li>Code du salon NIM-XXXX à partager</li>
+                    <li>Victoire +5, défaite −5</li>
+                    <li>Un spectateur peut défier le gagnant</li>
+                </ul>
+            </article>
+        </div>
+
+        <!-- Carte non sélectionnée : Tournoi -->
+        <div class="col-12 col-md-6">
+            <article class="carte" data-type="tournoi">
+                <span class="choix"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span>
+
+                <svg class="icone-carte" width="36" height="36" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 4h8v6a4 4 0 0 1-8 0V4zM8 6H4v2a3 3 0 0 0 4 2.8M16 6h4v2a3 3 0 0 1-4 2.8M12 14v4M8 20h8"/>
+                </svg>
+                <h2 class="titre-carte">Tournoi</h2>
+                <p class="description">Vous êtes l'organisateur : 4, 8 ou 16 joueurs, avec tableau automatique.</p>
+
+                <ul class="avantages list-unstyled mb-0">
+                    <li>Quarts, demi-finales, finale générés</li>
+                    <li>Matchs en P2P, résultats publiés en direct</li>
+                    <li>Vous fixez le nombre de participants</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!--  REJOINDRE  -->
+    <section class="bloc-salons">
+        <div class="row g-4">
+            <div class="col-12 col-md-6">
+                <label for="code-salon" class="etiquette">Rejoindre un salon existant</label>
+                <div class="d-flex gap-3">
+                    <input id="code-salon" type="text" class="champ flex-grow-1" placeholder="NIM____" maxlength="10">
+                    <button type="button" class="bouton bouton-secondaire">
+                        <span class="bouton-texte">Rejoindre</span>
+                    </button>
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <p class="etiquette">Vos salons ouverts</p>
+                <div class="champ d-flex justify-content-between align-items-center">
+                    <span>NIM-7K4Q</span>
+                    <span class="puce">Classique · 2 / 2</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 4. PIED DE PAGE ===== -->
+    <footer class="pied d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mt-auto">
+        <p class="info mb-0">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>
+            </svg>
+            Le créateur du salon en est l'organisateur.
+        </p>
+        <div class="d-flex gap-3">
+            <button type="button" class="bouton bouton-secondaire"><span class="bouton-texte">Annuler</span></button>
+            <button type="button" class="bouton bouton-principal"><span class="bouton-texte">Continuer</span></button>
+        </div>
+    </footer>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="gestionsalon.js"></script>
+</body>
+</html>
