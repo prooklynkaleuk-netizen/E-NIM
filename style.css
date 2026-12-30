@@ -1,0 +1,626 @@
+:root{
+--bouton:
+
+
+}
+    
+body{
+    background-color: #0e0a0b;
+        color: white;
+    
+}
+strong{
+    font-size: 3em;
+}
+#entete{
+    display: flex;
+    flex-direction: row;
+    padding:0px;
+    .bouton{
+            margin-left: 1em;
+            display: flex;
+            align-items: center;
+            background-color: #f2c23c;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            justify-content: center;
+            border: solid  white;
+            
+        }
+        #lien{
+                width: 30px;
+                height: 30px;
+                background-color: rgb(201, 182, 182);
+                margin: 20px;
+            }
+        
+    #ente{
+        margin-left: 50em;
+        display: flex;
+        flex-direction: row;
+
+    }
+}
+.section{
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    margin-left: 0px;
+    color: #fff6ec;
+
+    .cadre{
+    
+        background-color: #1b1210;
+        padding: 30px;
+    
+        margin-left: 30px;
+        width: 1000px;
+        height: 520px;
+        
+        border-radius: 20px;
+        border: solid  #5c433c;
+        
+        #Etape{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color:  #2e221f;
+            border-radius: 20px;
+            width: 150px;
+            height: 30px;
+            strong{
+                font-size: large;
+            }
+        }
+
+        .perd{
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            padding: 10px;
+            margin-left: 40px;
+            font-size:  bold 25px;
+            background-color: rgb(239, 77, 77);
+            color: #1b1210;
+            border-radius: 30px;
+            width: 70px;
+            height: 20px;
+        }
+        #gagne{
+            width: 100px;
+            background-color: rgb(31, 228, 103);
+        }
+        .design{
+            display: flex;
+            flex-direction: row;
+            margin-left: 100px;
+            .dessin{
+                width: 20px;
+                height: 80px;
+                margin: 10px;
+                border: 2px dashed #493a36;
+                border-radius: 40px;
+
+            }
+            #des{
+                border: solid white;
+                background-color: #e85a0c;
+                box-shadow: 0 0 15px #ff7d03;
+            }
+            #dess{
+                border: solid white;
+                background-color: #e85a0c;
+                box-shadow: 0 0 15px #ff7d03; 
+            }
+        }
+        .cad{
+            display: flex;
+            flex-direction: row;
+            margin: auto;
+            padding:20px;
+           
+            #cader{
+                display: flex;
+                align-content: center;
+                justify-content: center;
+                margin-left: 200px;
+                background: linear-gradient(#f88017,#de4f02);
+                color: #fbfbfb;
+                border: solid  white;
+                border-radius: 10px;
+                transform: skewX(-8deg);
+                cursor: pointer;
+                
+            }
+        }
+        .cade{
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            flex-direction: row;
+            margin: 30px;
+            padding:10px;
+             width: 80px;
+            border-radius:10px;
+            border: solid  #2e221f;
+            transform: skewX(-8deg);
+        }
+        .cadre{
+            background-color: #1b1210;
+            margin-left: 30px;
+            padding: 2px;
+            width: 500px;
+            height: 300px;
+            border-radius: 5%;
+            border: solid  #2e221f;
+            
+        }
+        
+     }.point_1{
+                display: flex;
+                flex-direction: row;
+                margin-left: 150px;
+                padding: 30px;
+            }
+            .point{
+
+                background-color:#493a36;
+                width: 15px;
+                height: 15px;
+                margin: 10px;
+                border-radius: 50%;
+            }
+    .ligne{
+        
+        padding: 10px;
+        margin-left: 0px;
+        font-size: 20px;
+         .ligner{
+             display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            background-color: #5c433c;
+            border-radius: 50%;
+        }
+        .ligne{
+            display:flex;
+        flex-direction: row;
+       
+        }
+    }
+}
+
+.tournoi{
+    display: flex;
+    flex-direction: row;
+    strong{
+        font-size: 2em;
+    }
+    #joueurs{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #46413f;
+        font-size: large;
+        border-radius: 20px;
+        width: 100px;
+        height: 20px;
+        margin: 10px;
+        padding: 5px;
+    }
+    #maitre{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+         background-color:#de4f02;
+         font-size:large;
+         color:#1b1210;
+        border-radius: 20px;
+        width: 250px;
+        height: 20px;
+        margin: 10px;
+        padding: 5px;
+    }
+    #demi{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color:#1f6fe0;
+        color: #1b1210;
+        border-radius: 20px;
+        width: 200px;
+        height: 20px;
+        margin: 10px;
+        padding: 5px;
+
+    }
+    #nouveau{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        transform: skewX(-8deg);
+        width: 200px;
+        height: 30px;
+        margin-left: 250px;
+        padding: 5px;
+        border: solid  #2e221f;
+        strong{
+            font-size: 1em;
+        }
+    }
+}
+.tournoi1{
+    display: flex;
+    flex-direction: row;
+    #quart{
+        padding: 40PX;
+        margin-left: 1px;
+    }
+    #demifinale{
+        padding: 40PX;
+        margin-left: 150px;
+    }
+    #finale{
+        padding: 40PX;
+        margin-left: 200px;
+    }
+    #champion{
+        padding: 40PX;
+        margin-left: 200px;
+    }
+}
+.tournoi2{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+  
+}
+.tournoi3{
+        margin: 20px;
+        width: 240px;
+        margin-right: 10px;
+        border-radius: 15px;
+        border: 1px solid #2e221f ;
+       
+    
+   }
+.tournoi4{
+     
+       width: 190px;
+       flex-shrink: 0;
+       
+        
+ }
+
+ .keleo{
+    padding-top: 60px;
+    margin-left: 90px;
+    #keleo{
+         border:solid #de4f02 ;
+         position: relative;
+    }
+    #keleo::before{
+        content: "VOTRE MACTH";
+        position: absolute;
+        top: -12PX;
+        right: 10PX;
+        background-color:#ef751e ;
+        color: #1b1210;
+        padding: 4px 10px;
+        border-radius: 20PX;
+        font-size: 13PX;
+        font-weight: bold;
+    }
+    
+    #Aicha{
+        border: solid #1f6fe0;
+        position: relative;
+    }
+    #Aicha::before{
+        content: "EN DIRECT";
+        position: absolute;
+        top:-12PX;
+        right: 10PX;
+        background-color: #1f6fe0;
+        color: #1b1210;
+        padding: 4PX 12PX;
+        border-radius: 20PX;
+        font-size: 15PX;
+        font-weight: bold;
+
+    }
+ }
+ .keleo1{
+    padding-top: 221px;
+    margin-left: 110px;
+    position: relative;
+    overflow: visible;
+ }
+ .keleo1::after{
+    content: "";
+    position: absolute;
+    top: 52%;
+    left: 240PX;
+    width: 81px;
+    height: 0PX;
+    border: 2px dashed #2e221f;
+    z-index: 5;
+ }
+
+#Vainqueur{
+    width: 240px;
+    height: 100px;
+    border-radius: 10px;
+    border:1px dashed #2e221f ;
+}
+.trait{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 15px;
+     border-top:1px solid #2e221f;
+}
+.determiner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 81px;
+    width: 150px;
+    height: 70px;
+    border-radius: 10px;
+    border: 1px dashed #2e221f;
+}
+#deter{
+     padding-top: 235px;
+}
+#JOUER{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 40px;
+    border-radius: 10px;
+    border: solid #cbdde1;
+    transform: skewX(-8deg);
+    background: linear-gradient(#f88017,#de4f02);
+}
+#REGARD{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 40px;
+    border-radius: 10px;
+    border: solid #cbdde1;
+    transform: skewX(-8deg);
+    background: linear-gradient(#17aae0,#0a6fc8);
+
+}
+/* TRACAGE DES LIGNES*/
+.quarts{
+    display: flex;
+    flex-direction: column;
+    position:relative;
+}
+.paire{
+    position: relative;
+    overflow: visible;
+   
+}
+/*LIGNES VERTICALES*/
+.paire::after{
+    content: "";
+    position: absolute;
+    top: 27%;
+    left: 300PX;
+    width: 3px;
+    height: 47%;
+    background-color: #e3660c;
+    z-index: 5;
+}
+/*LIGNES QUI PARTENT VERS LA DEMI FINALE*/
+.paire::before{
+     content: "";
+    position: absolute;
+    top: 50%;
+    left: 300PX;
+    width: 81px;
+    height: 2PX;
+    background-color: #e06208;
+    z-index: 5;
+}
+/*LIGNES QUI PARTENT VERS LES DEUx rencontres*/
+.paire .tournoi3{
+    position:relative;
+    overflow: visible;
+
+}
+.paire .tournoi3::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -40px;
+    width: 40px;
+    height: 3PX;
+    background-color: #eb680b;
+    z-index: 5;
+}
+
+.paire1{
+    position: relative;
+    overflow: visible;
+   
+}
+/*LIGNES VERTICALES*/
+.paire1::after{
+    content: "";
+    position: absolute;
+    top: 12.3%;
+    left: 300PX;
+    width: 0px;
+    height: 60%;
+    border: 2px dashed #2e221f;
+    z-index: 5;
+}
+/*LIGNES QUI PARTENT VERS LA DEMI FINALE*/
+.paire1::before{
+     content: "";
+    position: absolute;
+    top: 45%;
+    left: 300PX;
+    width: 81px;
+    height: 0PX;
+    border: 2px dashed #2e221f ;
+    
+    z-index: 5;
+}
+/*LIGNES QUI PARTENT VERS LES DEUx rencontres*/
+.paire1 .tournoi3{
+    position:relative;
+    overflow: visible;
+
+}
+.paire1 .tournoi3::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -40px;
+    width: 34px;
+    height: 0PX;
+     border: 2px dashed #2e221f;
+    z-index: 5;
+}
+
+#marge{
+padding-bottom: 70px;
+margin-left: 40px;
+}
+
+.creer_tournoi{
+    display: flex;
+    flex-direction: row;
+    .creer_tournoi1{
+        margin: 20px;
+        padding: 30px;
+           width: 450px;
+           border-radius: 20px;
+        background-color:#170b08;
+        border: 1px solid #2e221f;
+        
+        button{
+            width: 100px;
+            height: 50px;
+            background-color:#170b08;
+            margin: 10px;
+            color: #cbdde1  ;
+           border-radius: 20px;
+           font-size: 2em;
+
+        }
+    }
+    #creer_tournoi1{
+        width: 800px;
+        #affront{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            height: 30px;
+            margin-left: 250px;
+           border-radius: 20px;
+           background-color:#726b69;
+        }
+    }
+}
+#orga{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 30px;
+    margin:  10px;
+    margin-left: 0px;
+    border-radius: 20px;
+    background-color:#f88017;
+    color: #1b1210;
+}
+.coupe{
+    display: flex;
+    align-items: center;
+    font-size: 1.5em;
+    width: 450px;
+    height: 50px;
+     margin:  10px;
+     margin-left: 0px;
+    border-radius: 10px;
+    border: solid #2e221f;
+    .coup{
+        margin-left: 15px;
+    }
+}
+.ouvrir{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    width: 450px;
+    height: 50px;
+     margin:  10px;
+     margin-left: 0px;
+    border-radius: 10px;
+    border: solid #dad4d2;
+    transform: skewX(-8deg);
+    background: linear-gradient(#f88017,#de4f02);
+    color: #170b08;
+}
+.joker{
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+    margin-left: 0px;
+    .joker1{
+            display: flex;
+        align-items: center;
+       
+        width: 50px;
+        height: 30px;
+        margin-left: 195px;
+        border-radius: 20px;
+         background-color:rgb(38, 167, 38);
+         #cercle{
+            margin: 2PX;
+            width: 20px;
+            height: 20px;
+            background-color: white;
+             border-radius: 50%;
+         }
+    }
+}
+#CHRONO{
+    margin: 20PX;
+    margin-left: 0PX;
+}
+#zone1{
+    padding-top: 20px;
+}
+#zone2{
+    padding-top: 60px;
+    margin-left: 25px;
+}
+#zone3{
+    padding-top: 130px;
+    margin-left: 25px;
+}
+#fine1{
+    padding-top: 80px;
+}
+#fine2{
+    padding-top: 50px;
+}
+#fine{
+    padding-top: 110px;
+}
